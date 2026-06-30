@@ -1,8 +1,11 @@
-Akun Admin
+# Link Hosting
+https://rendias.gt.tc/login
+
+# Akun Admin
 Email: admin@siakad.local
 Password: password123
 
-Akun Mahasiswa:
+# Akun Mahasiswa:
 Email: mahasiswa@siakad.local
 Password: password123
 
